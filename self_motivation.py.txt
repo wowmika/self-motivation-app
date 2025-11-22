@@ -1,0 +1,24 @@
+print("\nWelcome to the Self Motivation Programme 🌟")
+print("Are you feeling demotivated? No worries — we are here to guide you ❤️\n")
+
+user_input1 = input("Are you feeling demotivated? (yes/no): ").lower()
+user_input2 = input("Are you having a bad day? (yes/no): ").lower()
+
+if user_input1 == "yes" or user_input2 == "yes":
+    user_input3 = input("\nWhat caused you to stop doing what you were so proud to do? \n→ ")
+    user_input4 = input("\nWhat do you think you did right or wrong? \n→ ")
+    user_input5 = input("\nWhat do you think you could have done differently? \n→ ")
+    user_input6 = input("\nWhat will you do differently to overcome this? \n→ ")
+
+    print("\n💡 Thank you for being honest with yourself.")
+    print("Here is your personalised motivation message:")
+    print("\n🔹 The reason that stopped you:", user_input3)
+    print("🔹 You feel you did right/wrong:", user_input4)
+    print("🔹 You could have done differently:", user_input5)
+    print("🔹 Your action plan to overcome this:", user_input6)
+
+    print("\n🌟 Remember: You are improving. Every struggle is progress. Keep going! 💪")
+
+else:
+    print("\nThat's great! Keep up your positive energy! 🌞")
+    print("Stay consistent and keep believing in yourself 💯")
